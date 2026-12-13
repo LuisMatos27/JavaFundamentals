@@ -1,4 +1,4 @@
-package com.matos.cursoJava.aula11;
+package com.matos.cursoJava.class11;
 
 public class floatPointVariables {
 

@@ -1,4 +1,4 @@
-package com.matos.cursoJava.aula10;
+package com.matos.cursoJava.class10;
 
 public class Variables {
 
