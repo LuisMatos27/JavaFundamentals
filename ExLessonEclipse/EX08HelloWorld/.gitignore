@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+
+# Eclipse build output
+bin/
+
+# Eclipse temporary files
+.metadata/
