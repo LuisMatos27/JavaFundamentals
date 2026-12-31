@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex10CelciustoFar {
+public class Ex10CelciustoFar {
 	public static void main(String[] args) {
 		/* This program has to ask for your temperature celcius and convert it to farenheit
 		 * using the formula f=(C * 9 / 5) + 32 */

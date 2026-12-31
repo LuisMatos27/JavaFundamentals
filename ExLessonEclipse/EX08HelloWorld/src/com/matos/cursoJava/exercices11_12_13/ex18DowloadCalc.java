@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex18DowloadCalc {
+public class Ex18DowloadCalc {
 
 	public static void main(String[] args) {
 		/* This exercise has to tell how many minutes a download will take*/

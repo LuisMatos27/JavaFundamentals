@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex12IdealPersonWeight {
+public class Ex12IdealPersonWeight {
 
 	public static void main(String[] args) {
 		/* This program will calculate the ideal weight for a person given her or his weight. */

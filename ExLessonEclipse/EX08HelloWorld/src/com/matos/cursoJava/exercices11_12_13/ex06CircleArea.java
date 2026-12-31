@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex06CircleArea {
+public class Ex06CircleArea {
 
 	public static void main(String[] args) {
 		/* This program has to ask for the radius of a circle and calculate the area   */

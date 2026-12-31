@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex05AvgMark {
+public class Ex05AvgMark {
 
 	public static void main(String[] args) {
 		/* The program should as the user for 2 marks

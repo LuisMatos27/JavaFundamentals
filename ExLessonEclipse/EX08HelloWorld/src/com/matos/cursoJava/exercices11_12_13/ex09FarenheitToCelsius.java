@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex09FarenheitToCelsius {
+public class Ex09FarenheitToCelsius {
 
 	public static void main(String[] args) {
 		/* This program has to ask for your temperature farenheit and convert it to celsius

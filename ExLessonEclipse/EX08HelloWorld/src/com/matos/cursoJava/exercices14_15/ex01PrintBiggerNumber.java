@@ -1,6 +1,6 @@
 package com.matos.cursoJava.exercices14_15;
 import java.util.Scanner;
-public class ex01PrintBiggerNumber {
+public class Ex01PrintBiggerNumber {
 
 	public static void main(String[] args) {
 		/* This program should ask the user for two numbers and print the biggest of them*/

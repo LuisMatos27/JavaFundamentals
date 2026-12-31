@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex03SexCheck {
+public class Ex03SexCheck {
 
 	public static void main(String[] args) {
 		/* Thos program has to check which sex is chose and print it or if its invalid alert the user */

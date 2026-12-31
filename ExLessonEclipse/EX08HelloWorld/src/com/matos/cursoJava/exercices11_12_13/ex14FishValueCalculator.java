@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex14FishValueCalculator {
+public class Ex14FishValueCalculator {
 
 	public static void main(String[] args) {
 		/* This program allow joao to controls the rentability of his work*/

@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex15Triangles {
+public class Ex15Triangles {
 
 	public static void main(String[] args) {
 		/* This program has to ask for 3 side of a triangle and figure if it is equilateral*/

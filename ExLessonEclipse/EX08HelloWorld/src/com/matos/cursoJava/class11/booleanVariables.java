@@ -1,6 +1,6 @@
 package com.matos.cursoJava.class11;
 
-public class booleanVariables {
+public class BooleanVariables {
 
 	public static void main(String[] args) {
 		

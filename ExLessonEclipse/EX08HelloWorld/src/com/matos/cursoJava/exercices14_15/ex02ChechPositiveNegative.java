@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex02ChechPositiveNegative {
+public class Ex02ChechPositiveNegative {
 
 	public static void main(String[] args) {
 		/* The program has to check whether a number is negative or positive and throw a message with that*/

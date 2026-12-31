@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex08PurchaseCheapestProduct {
+public class Ex08PurchaseCheapestProduct {
 
 	public static void main(String[] args) {
 		/* This program should ask the users for 3 product prices and figure which is the cheapest and

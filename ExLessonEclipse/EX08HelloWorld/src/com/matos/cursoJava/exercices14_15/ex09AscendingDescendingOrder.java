@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
-public class ex09AscendingDescendingOrder {
+public class Ex09AscendingDescendingOrder {
 	public static void main(String[] args) {
 		/* This program as to ask the user for 3 numbers and show them in descending order*/
 		Scanner scan = new Scanner(System.in);

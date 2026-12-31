@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex05ConvertMtoCM {
+public class Ex05ConvertMtoCM {
 
 	public static void main(String[] args) {
 		/* This program is has to converts a unity given em meters to CM*/

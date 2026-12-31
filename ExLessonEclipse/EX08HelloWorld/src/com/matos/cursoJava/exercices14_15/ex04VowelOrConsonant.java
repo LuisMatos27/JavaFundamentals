@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex04VowelOrConsonant {
+public class Ex04VowelOrConsonant {
 
 	public static void main(String[] args) {
 		/* This program should ask the user for a letter and figure is it is a vowel or a consonant.

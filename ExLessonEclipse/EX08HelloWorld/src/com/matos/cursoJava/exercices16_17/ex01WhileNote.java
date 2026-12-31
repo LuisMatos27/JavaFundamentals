@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices16_17;
 
 import java.util.Scanner;
 
-public class ex01WhileNote {
+public class Ex01WhileNote {
 
 	public static void main(String[] args) {
 		/* This program aims to validate a grade between 0 and 10,

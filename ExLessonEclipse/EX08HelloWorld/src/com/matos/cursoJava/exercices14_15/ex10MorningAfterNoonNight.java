@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex10MorningAfterNoonNight {
+public class Ex10MorningAfterNoonNight {
 
 	public static void main(String[] args) {
 		/* This program has to ask at what time of the day you study and greet you according*/

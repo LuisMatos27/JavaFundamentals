@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex02ShowTypedNumber {
+public class Ex02ShowTypedNumber {
 
 	public static void main(String[] args) {
 		/* This program has the objective to ask the user for a number and then show the number typed by the user

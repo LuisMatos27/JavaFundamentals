@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices16_17;
 
 import java.util.Scanner;
 
-public class ex02CheckNamePassword {
+public class Ex02CheckNamePassword {
 
 	public static void main(String[] args) {
 		/*

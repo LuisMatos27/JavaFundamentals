@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex03SumTwoNumbers {
+public class Ex03SumTwoNumbers {
 
 	public static void main(String[] args) {
 		/* This program has the objective to ask the user for two numbers than add them and show*/

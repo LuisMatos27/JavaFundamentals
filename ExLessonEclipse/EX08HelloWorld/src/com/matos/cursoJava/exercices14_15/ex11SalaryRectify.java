@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex11SalaryRectify {
+public class Ex11SalaryRectify {
 
 	public static void main(String[] args) {
 		/* This program should ask the salary and rectify it based on rules for a salary raise */

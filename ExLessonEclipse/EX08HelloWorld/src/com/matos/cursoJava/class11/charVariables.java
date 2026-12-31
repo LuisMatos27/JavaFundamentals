@@ -1,6 +1,6 @@
 package com.matos.cursoJava.class11;
 
-public class charVariables {
+public class CharVariables {
 
 	public static void main(String[] args) {
 		

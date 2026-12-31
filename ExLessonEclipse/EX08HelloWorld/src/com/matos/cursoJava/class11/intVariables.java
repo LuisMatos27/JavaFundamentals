@@ -1,6 +1,6 @@
 package com.matos.cursoJava.class11;
 
-public class intVariables {
+public class IntVariables {
 
 	public static void main(String[] args) {
 	

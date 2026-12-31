@@ -1,6 +1,6 @@
 package com.matos.cursoJava.class11;
 
-public class floatPointVariables {
+public class FloatPointVariables {
 
 	public static void main(String[] args) {
 		

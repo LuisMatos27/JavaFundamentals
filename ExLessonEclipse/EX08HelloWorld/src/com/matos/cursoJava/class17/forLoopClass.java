@@ -1,7 +1,7 @@
 package com.matos.cursoJava.class17;
 
 
-public class forLoopClass {
+public class ForLoopClass {
 
 	public static void main(String[] args) {
 		

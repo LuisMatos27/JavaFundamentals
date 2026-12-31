@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex13WeekDaySwitch {
+public class Ex13WeekDaySwitch {
 
 	public static void main(String[] args) {
 		/* This program has read a number  1 - x a show the weekday or weekend day accordingly */

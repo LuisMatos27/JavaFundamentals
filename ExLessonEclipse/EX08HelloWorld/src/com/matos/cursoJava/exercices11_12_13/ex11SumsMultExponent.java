@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex11SumsMultExponent {
+public class Ex11SumsMultExponent {
 
 	public static void main(String[] args) {
 		/* This program has the objective to ask the user 2 integers and a real number and show

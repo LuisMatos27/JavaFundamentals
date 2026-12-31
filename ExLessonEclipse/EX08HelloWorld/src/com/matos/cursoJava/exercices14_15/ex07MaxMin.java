@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex07MaxMin {
+public class Ex07MaxMin {
 
 	public static void main(String[] args) {
 		/* This program should ask the users for 3 numbers and figure which is the biggest and the lowest*/

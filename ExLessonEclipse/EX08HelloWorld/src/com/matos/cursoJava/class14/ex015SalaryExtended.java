@@ -1,7 +1,7 @@
 package com.matos.cursoJava.class14;
 import java.util.Scanner;
 
-public class ex015SalaryExtended {
+public class Ex015SalaryExtended {
 
 	public static void main(String[] args) {
 		

@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex14BracketsAvgApprovedOrNot {
+public class Ex14BracketsAvgApprovedOrNot {
 		
 	public static void main(String[] args) {
 		/* This program asks 2 notes calculates the AVG, check the brackets for the AVG mark and approve or fail the student*/

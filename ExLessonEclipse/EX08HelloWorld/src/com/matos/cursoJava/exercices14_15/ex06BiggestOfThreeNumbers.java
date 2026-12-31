@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex06BiggestOfThreeNumbers {
+public class Ex06BiggestOfThreeNumbers {
 
 	public static void main(String[] args) {
 		/* This program should ask the users for 3 numbers and figure which is the biggest*/

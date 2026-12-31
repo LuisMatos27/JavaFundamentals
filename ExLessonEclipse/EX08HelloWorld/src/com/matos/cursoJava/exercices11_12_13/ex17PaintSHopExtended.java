@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices11_12_13;
 
 import java.util.Scanner;
 
-public class ex17PaintSHopExtended {
+public class Ex17PaintSHopExtended {
 
 	public static void main(String[] args) {
 		/* This program has to calculate how much will the paint cost depending on the square meters*/

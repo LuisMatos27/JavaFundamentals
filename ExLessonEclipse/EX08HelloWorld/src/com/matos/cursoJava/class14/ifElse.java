@@ -2,7 +2,7 @@ package com.matos.cursoJava.class14;
 
 import java.util.Scanner;
 
-public class ifElse {
+public class IfElse {
 
 	public static void main(String[] args) {
 		Scanner scan = new Scanner(System.in);

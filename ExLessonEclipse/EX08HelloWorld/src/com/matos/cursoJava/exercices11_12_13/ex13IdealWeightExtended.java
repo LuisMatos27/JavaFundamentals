@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex13IdealWeightExtended {
+public class Ex13IdealWeightExtended {
 
 	public static void main(String[] args) {
 		/* This program calculates the ideal weight whether if men ,women and

@@ -1,7 +1,7 @@
 package com.matos.cursoJava.exercices11_12_13;
 import java.util.Scanner;
 
-public class ex08SalaryCalculation {
+public class Ex08SalaryCalculation {
 
 	public static void main(String[] args) {
 		/* This program has to ask for your salary and worked hours and then show how much you earn*/

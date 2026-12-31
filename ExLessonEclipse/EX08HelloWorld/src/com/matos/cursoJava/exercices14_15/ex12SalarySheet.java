@@ -2,7 +2,7 @@ package com.matos.cursoJava.exercices14_15;
 
 import java.util.Scanner;
 
-public class ex12SalarySheet {
+public class Ex12SalarySheet {
 
 	public static void main(String[] args) {
 		/*This program will calculate the net slary of a emplyee and show a detailed slip*/
